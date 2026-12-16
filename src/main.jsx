@@ -44,6 +44,12 @@ import '@fontsource/be-vietnam-pro/700.css'
 import '@fontsource/be-vietnam-pro/800.css'
 import './style.css'
 
+const summit = new URL('./public/summit.png', document.baseURI)
+document.documentElement.style.setProperty(
+  '--summit-art',
+  'url("' + summit.href + '")',
+)
+
 const Reader = lazy(() => import('./Reader'))
 const Lab = lazy(() => import('./Lab'))
 const navItems = [
@@ -165,7 +171,7 @@ function App() {
               window.scrollTo(0, 0)
             }}
           >
-            <img src="/logo.svg" alt="" width="35" height="35" />
+            <img src="./public/logo.svg" alt="" width="35" height="35" />
             PyRoad
           </a>
           <nav>

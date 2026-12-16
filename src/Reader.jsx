@@ -16,17 +16,14 @@ import { Level, Save } from './Controls'
 import { sections, lessons, origin, source, url, two } from './model'
 import { Snippet } from './Lab'
 import guides from './guides'
+import files, { loadLibrary } from './library'
+import { readWiki } from './wiki'
 import { catalog, defaults, options, simUrl } from './sim/catalog'
 const Visualizer = React.lazy(() => import('./sim/Visualizer'))
 const TraceViewer = React.lazy(() => import('./sim/TraceViewer'))
 import 'katex/dist/katex.min.css'
 import './reader.css'
 
-const files = import.meta.glob('../examples/*.py', {
-  query: '?raw',
-  import: 'default',
-  eager: true,
-})
 // Zero-based positions in each Wiki article, including its input/output blocks.
 // A few locations share a runnable implementation from another chapter.
 const primarySlots = {
@@ -127,7 +124,7 @@ function relatedSamples(lesson) {
   )
 }
 
-function prepare(body, { path, chapter }, samples) {
+function prepare(body, { path, chapter, title }, samples) {
   const root = document.createElement('div')
   root.innerHTML = DOMPurify.sanitize(body, {
     FORBID_TAGS: [
@@ -157,8 +154,9 @@ function prepare(body, { path, chapter }, samples) {
   if (
     first &&
     root.querySelectorAll('h1').length === 1 &&
-    first.textContent.trim() ===
-      root.firstElementChild?.firstElementChild?.textContent.trim()
+    (first.textContent.trim() === title ||
+      first.textContent.trim() ===
+        root.firstElementChild?.firstElementChild?.textContent.trim())
   )
     first.remove()
   const targets = [],
@@ -170,7 +168,11 @@ function prepare(body, { path, chapter }, samples) {
     const lang = pre.querySelector('code')?.className || ''
     return (
       !lang.includes('language-text') &&
-      (lang.includes('language-') || path.endsWith('dynamic-programming'))
+      (lang.includes('language-') ||
+        path.endsWith('dynamic-programming') ||
+        /#include|std::|\b(?:int|long long|void)\s+\w+|cin\s*>>|cout\s*<</.test(
+          pre.textContent,
+        ))
     )
   })
   for (const sample of samples) {
@@ -242,7 +244,8 @@ function prepare(body, { path, chapter }, samples) {
         (l) =>
           l.path &&
           target.host === 'wiki.vnoi.info' &&
-          l.path === target.pathname.slice(1),
+          l.path.toLowerCase().replace(/^vi\//, '') ===
+            target.pathname.slice(1).toLowerCase().replace(/^vi\//, ''),
       )
       if (local && !target.hash) link.href = url(local)
       else {
@@ -312,14 +315,37 @@ function Wiki({ data, openLab, lesson }) {
   )
 }
 
-export default function Reader({
-  route,
-  lesson: l,
-  saved,
-  done,
-  toggle,
-  openLab,
-}) {
+export default function Reader(props) {
+  const [status, setStatus] = useState('loading')
+  useEffect(() => {
+    if (status !== 'loading') return
+    let live = true
+    loadLibrary().then(
+      () => {
+        if (live) setStatus('ready')
+      },
+      () => {
+        if (live) setStatus('failed')
+      },
+    )
+    return () => {
+      live = false
+    }
+  }, [status])
+  if (status === 'failed')
+    return (
+      <div className="issue">
+        Không tải được dữ liệu. Kiểm tra tệp lessons.json ở thư mục gốc.
+        <button className="secondary" onClick={() => setStatus('loading')}>
+          Thử lại
+        </button>
+      </div>
+    )
+  if (status !== 'ready') return <p className="loading">Đang mở bài học…</p>
+  return <LessonReader {...props} />
+}
+
+function LessonReader({ route, lesson: l, saved, done, toggle, openLab }) {
   const index = lessons.indexOf(l),
     previous = lessons[index - 1],
     next = lessons[index + 1]
@@ -364,9 +390,8 @@ export default function Reader({
     if (!l.path || data || playing || onlyCode) return
     const ctrl = new AbortController()
     setData(null)
-    fetch('/api/lesson/' + l.id, { signal: ctrl.signal })
-      .then((r) => r.json())
-      .then(({ body }) => {
+    readWiki(l.path, ctrl.signal)
+      .then((body) => {
         if (!body) throw Error()
         setData(prepare(body, l, samples))
       })

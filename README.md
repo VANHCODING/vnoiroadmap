@@ -2,17 +2,15 @@
 
 Học lập trình thi đấu bằng Python 3 theo [lộ trình tổng quát của VNOI Wiki](https://wiki.vnoi.info/roadmap/general-roadmap). Đây là dự án tự học độc lập.
 
-## Bản gọn cho GitHub
+## GitHub Pages
 
-Tệp `lessons.json` chứa mã Python và dữ liệu mô phỏng. Khi chạy Vite, dự án tự tạo
-`examples/` và `public/steps/` từ tệp này. Giữ `lessons.json` ở cùng cấp với
-`package.json`. Sau khi chỉnh các ví dụ, chạy `npm.cmd run steps` để cập nhật
-`lessons.json`. Nếu cần bản để tải lên qua trình duyệt, chạy
-`python scripts/github.py` sau khi tạo lại các bước.
+Đặt `index.html`, `lessons.json`, `public/` và `site/` ở gốc nhánh `main`. Bốn mục này chứa toàn bộ phần chạy trên trình duyệt, gồm cả Python. Trong **Settings → Pages**, chọn **Deploy from a branch**, nhánh **main**, thư mục **/(root)**. Đường dẫn tương đối hỗ trợ cả trang dự án như `/vnoiroadmap/`.
+
+Để lưu cả mã nguồn, đưa thêm `src/`, `scripts/`, các tệp cấu hình, tài liệu và tệp khởi động lên cùng cấp. Bỏ qua `.git/` và các thư mục sinh ra khi phát triển như `node_modules/`, `examples/` và `public/steps/`.
 
 ## Mở trên Windows
 
-Nhấp đúp **Mo-PyRoad.cmd**. Trang mở tại [127.0.0.1:5173](http://127.0.0.1:5173/). Giữ cửa sổ máy chủ mở trong lúc học. Lần đầu trên máy mới cần Node.js và Internet để cài thư viện. Dự án được kiểm thử với Node.js 24.
+Nhấp đúp **Mo-PyRoad.cmd**. Trang mở tại [127.0.0.1:5173](http://127.0.0.1:5173/). Giữ cửa sổ máy chủ mở trong lúc học. Bản đã biên dịch chỉ cần Node.js và trình duyệt. Dự án được kiểm thử với Node.js 24.
 
 Nhấn **Ctrl + K** để tìm không dấu. Mở một bài rồi chọn **Ví dụ Python** để xem các cách cài đặt. Chọn **Chạy thử**, sửa mã, nhập dữ liệu cho `input()` nếu cần và nhấn **Ctrl + Enter**. Mỗi lần chạy dùng một trình thông dịch Pyodide mới trong Web Worker. Nút dừng và giới hạn 25 giây giúp thoát khỏi vòng lặp dài. Mã do bạn nhập chạy trong trình duyệt. Chỉ chạy mã mà bạn tin cậy.
 
@@ -41,9 +39,9 @@ Trong thẻ **Ví dụ Python**, chọn ví dụ và bấm **Mô phỏng ví d�
 ## Nội dung
 
 - Danh mục gồm 26 chương, 126 mục, theo thứ tự và mức độ của [VNOI Wiki](https://wiki.vnoi.info/roadmap/general-roadmap) ngày 16/12/2026.
-- 119 mục dẫn đến 109 bài Wiki khác nhau. Máy chủ lấy bài theo yêu cầu khi có mạng, chỉ chấp nhận những đường dẫn trong danh mục. Bản đọc hiển thị phần lý thuyết, tác giả, công thức và liên kết bài gốc. Ảnh bên ngoài phụ thuộc vào máy chủ nguồn. Nội dung gốc thuộc các tác giả ghi trong bài.
+- 119 mục dẫn đến 109 bài Wiki khác nhau. Trình duyệt tải bài theo yêu cầu từ [kho nội dung VNOI](https://github.com/VNOI-Admin/vnoi_wiki), chỉ chấp nhận đường dẫn trong danh mục. Lý thuyết và ảnh bên ngoài cần kết nối mạng. Nội dung gốc thuộc các tác giả ghi trong bài.
 - Sáu mục không có liên kết bài viết và mục Hàng đợi dẫn đến tài liệu C++ được bổ sung bài tiếng Việt riêng trong `src/guides.js`.
-- Có 232 chương trình trong `examples/`. Mỗi mục có ít nhất một chương trình, ví dụ `10-03.py` là Dijkstra. Những tệp có hậu tố như `03-01_3.py` là ví dụ bổ sung. Một số đoạn được gộp, rút gọn hoặc thay bằng ví dụ mới cùng chủ đề. Phần văn xuôi gốc có thể nhắc đến cú pháp và thư viện C++. Hãy xem liên kết nguồn nếu cần đối chiếu một biến thể chưa được chuyển.
+- Có 232 chương trình và bản ghi mô phỏng trong `lessons.json`. Mỗi mục có ít nhất một chương trình, ví dụ `10-03` là Dijkstra. Những mã có hậu tố như `03-01_3` là ví dụ bổ sung. Một số đoạn được gộp, rút gọn hoặc thay bằng ví dụ mới cùng chủ đề. Phần văn xuôi gốc có thể nhắc đến cú pháp và thư viện C++. Hãy xem liên kết nguồn nếu cần đối chiếu một biến thể chưa được chuyển.
 - Các ví dụ dùng dữ liệu nhỏ để minh họa. Khi nộp bài cần điều chỉnh cách đọc, ghi và tối ưu theo giới hạn thời gian, bộ nhớ và độ sâu đệ quy.
 - Tranh đầu trang và thông tin tạo ảnh được lưu trong [ART.md](ART.md).
 
@@ -54,7 +52,7 @@ npm.cmd ci
 npm.cmd run dev -- --host 127.0.0.1
 ```
 
-Sau khi sửa ví dụ Python hoặc `src/sim/record.py`, chạy `npm.cmd run steps` để tạo lại bản ghi trong `public/steps/`. Thao tác này thực thi mọi mã trong `examples/` trên máy, hãy kiểm tra mã trước khi chạy. Dùng Python 3.10 trở lên để kiểm thử.
+Để chỉnh ví dụ Python, chạy `node scripts/lessons.mjs` để tạo thư mục `examples/`. Sau khi sửa ví dụ hoặc `src/sim/record.py`, chạy `npm.cmd run steps` để cập nhật `lessons.json`. Thao tác này thực thi mọi mã trong `examples/` trên máy, hãy kiểm tra mã trước khi chạy. Dùng Python 3.10 trở lên để kiểm thử.
 
 ```powershell
 npm.cmd test
@@ -62,4 +60,4 @@ npm.cmd run build
 npm.cmd start
 ```
 
-Máy chủ Vite và Vite Preview đều cung cấp tuyến `/api/lesson/<mã bài>` cho trình đọc. Mở trực tiếp `dist/index.html` hoặc chỉ đưa thư mục tĩnh lên một dịch vụ lưu trữ sẽ thiếu tuyến này. Khi Wiki thay đổi cấu trúc HTML hoặc thứ tự các khối mã, hãy kiểm tra các ánh xạ trong `src/Reader.jsx`.
+Sau mỗi lần chỉnh mã giao diện, chạy `npm.cmd run build` và đưa thư mục `site/` đã cập nhật lên GitHub. Khi Wiki thay đổi cấu trúc hoặc thứ tự các khối mã, kiểm tra các ánh xạ trong `src/Reader.jsx`.

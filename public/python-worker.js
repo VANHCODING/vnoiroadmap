@@ -1,13 +1,16 @@
 // A new interpreter for each run keeps input, imports and globals isolated.
-importScripts('/runtime/pyodide.js')
+const runtime = new URL('../site/runtime/', self.location.href).href
+importScripts(runtime + 'pyodide.js')
 onmessage = async ({ data: { code, input, recorder } }) => {
   try {
-    const py = await loadPyodide({ indexURL: '/runtime/' })
+    const py = await loadPyodide({ indexURL: runtime })
     py.globals.set('source', code)
     py.globals.set('stdin', input)
     if (recorder) {
       await py.runPythonAsync(recorder)
-      const trace = await py.runPythonAsync('json.dumps(record(source), ensure_ascii=False)')
+      const trace = await py.runPythonAsync(
+        'json.dumps(record(source), ensure_ascii=False)',
+      )
       postMessage({ trace: JSON.parse(trace) })
       return
     }

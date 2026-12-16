@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url'
 
 export function setupPython() {
   const from = dirname(fileURLToPath(import.meta.resolve('pyodide')))
-  const to = resolve('public/runtime')
+  const to = resolve('site/runtime')
   mkdirSync(to, { recursive: true })
   for (const name of [
     'pyodide.js',

@@ -1,3 +1,4 @@
+import { recordingFor } from '../library'
 import { useState, useEffect, useMemo, useRef } from 'react'
 import {
   ChevronDown,
@@ -239,7 +240,7 @@ function TraceRun({
       return
     }
     working(true)
-    const w = (worker.current = new Worker('/python-worker.js'))
+    const w = (worker.current = new Worker('./public/python-worker.js'))
     function fail(err) {
       cancel()
       warn(err)
@@ -380,34 +381,18 @@ function TraceRun({
 }
 
 export default function TraceViewer(props) {
-  const [template, setTemplate] = useState()
-  const [retry, again] = useState(0)
   const { sample } = props
-  useEffect(() => {
-    const ctrl = new AbortController()
-    setTemplate(null)
-    fetch('/steps/' + sample.stem + '.json', { signal: ctrl.signal })
-      .then((r) => r.json())
-      .then((r) => {
-        if (!ctrl.signal.aborted)
-          setTemplate(r.code === sample.code.replace(/\r\n/g, '\n') ? r : false)
-      })
-      .catch(() => {
-        if (!ctrl.signal.aborted) setTemplate(false)
-      })
-    return () => ctrl.abort()
-  }, [sample, retry])
+  const template = useMemo(() => {
+    try {
+      const r = recordingFor(sample.stem)
+      return r.code === sample.code.replace(/\r\n/g, '\n') ? r : null
+    } catch {
+      return null
+    }
+  }, [sample])
   if (!template)
     return props.active ? (
-      <div className="loading">
-        {template === false ? (
-          <button className="secondary" onClick={() => again(retry + 1)}>
-            Không tải được mô phỏng · Thử lại
-          </button>
-        ) : (
-          'Đang dựng mô phỏng…'
-        )}
-      </div>
+      <p className="issue">Dữ liệu mô phỏng chưa khớp với ví dụ Python.</p>
     ) : null
   return <TraceRun template={template} {...props} />
 }

@@ -89,7 +89,7 @@ export default function Lab({ standalone, initial = hello, title }) {
     if (running) return
     setRunning(true)
     setResult(null)
-    const w = (worker.current = new Worker('/python-worker.js'))
+    const w = (worker.current = new Worker('./public/python-worker.js'))
     w.onmessage = (e) => finish(e.data)
     w.onerror = () =>
       finish({
