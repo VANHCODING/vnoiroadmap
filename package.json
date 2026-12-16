@@ -1,0 +1,30 @@
+{
+  "name": "pyroad",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "steps": "python scripts/steps.py",
+    "test": "python scripts/verify.py && python scripts/steps.py --test && node --test scripts/simulations.test.mjs && node scripts/render-steps.mjs",
+    "start": "vite preview --host 127.0.0.1 --port 5173 --strictPort",
+    "pretest": "node scripts/lessons.mjs",
+    "presteps": "node scripts/lessons.mjs",
+    "poststeps": "node scripts/lessons.mjs --repack"
+  },
+  "dependencies": {
+    "@fontsource/be-vietnam-pro": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@vitejs/plugin-react": "^6.3.1",
+    "dompurify": "^3.5.1",
+    "highlight.js": "^11.13.0",
+    "katex": "^0.19.1",
+    "lucide-react": "^1.93.0",
+    "pyodide": "^0.29.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.4"
+  }
+}

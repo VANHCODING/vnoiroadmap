@@ -1,0 +1,384 @@
+.crumb,
+.crumb a,
+.back,
+.lessonIndex h3,
+.next a,
+.lab-link,
+.reading-tools,
+.reading-tools button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.crumb {
+  color: var(--muted);
+  margin: 27px 0 22px;
+  font-size: 13px;
+}
+.crumb a {
+  font-weight: 600;
+  white-space: nowrap;
+}
+.article {
+  padding: 34px 42px;
+}
+.article h1 {
+  font-size: clamp(26px, 3vw, 36px);
+  overflow-wrap: anywhere;
+  letter-spacing: -1.15px;
+  margin: 13px 0 16px;
+}
+.summary {
+  font-size: 16px;
+  color: var(--muted);
+  line-height: 1.75;
+}
+.reading-tools {
+  gap: 25px;
+  border-bottom: 1px solid var(--border);
+  margin: 18px 0 24px;
+}
+.reading-tools button {
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 14px;
+  padding: 14px 0;
+  border-bottom: 2px solid transparent;
+}
+.reading-tools button.selected {
+  color: var(--hot);
+  border-color: var(--accent);
+}
+.wiki {
+  line-height: 1.9;
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+.wiki h1,
+.wiki h2,
+.wiki h3,
+.wiki h4,
+.inlineSample section {
+  scroll-margin-top: calc(var(--head) + 20px);
+}
+.wiki h1,
+.wiki h2,
+.wiki h3 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.55px;
+  margin: 30px 0 14px;
+  line-height: 1.45;
+}
+.wiki h3 {
+  font-size: 19px;
+}
+.wiki h4 {
+  margin: 24px 0 12px;
+}
+.wiki p,
+.wiki ul,
+.wiki ol {
+  margin: 14px 0;
+}
+.wiki li {
+  margin: 7px 0;
+}
+.wiki img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: auto;
+  border-radius: 8px;
+  background: white;
+}
+.wiki blockquote,
+.issue {
+  margin: 16px 0;
+  background: var(--soft);
+  border-left: 3px solid var(--accent);
+  padding: 12px 20px;
+  border-radius: 0 8px 8px 0;
+}
+.wiki a,
+.credit a {
+  color: #1971c9;
+}
+.dark .wiki a,
+.dark .credit a {
+  color: #83bdfc;
+}
+.wiki a:hover,
+.credit a:hover {
+  text-decoration: underline;
+}
+.wiki table {
+  border-collapse: collapse;
+  display: block;
+  overflow-x: auto;
+  font-size: 14px;
+}
+.wiki td,
+.wiki th {
+  border: 1px solid var(--border);
+  padding: 6px 12px;
+}
+.wiki th {
+  background: var(--soft);
+}
+.wiki ul,
+.wiki ol {
+  padding-left: 24px;
+}
+.wiki :not(pre) > code,
+.wiki pre:not(.snippet pre) {
+  background: var(--soft);
+  padding: 3px 5px;
+  border-radius: 6px;
+  font:
+    14px 'JetBrains Mono',
+    monospace;
+  overflow-x: auto;
+}
+.wiki pre:not(.snippet pre) {
+  padding: 15px;
+}
+.wiki .katex {
+  font-size: 1.1em;
+}
+.wiki .katex-display {
+  overflow: auto;
+  padding: 7px 0;
+}
+.wiki .katex-display > .katex {
+  width: max-content;
+  min-width: 100%;
+}
+.inlineSample h4 {
+  font-size: 14px;
+  color: var(--muted);
+}
+.inlineSample .snippet {
+  margin-top: 9px;
+}
+.wiki pre code {
+  font: inherit;
+}
+.credit,
+.loading,
+.issue,
+.back {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.75;
+}
+.credit {
+  margin: 28px 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+.back {
+  margin-left: 4px;
+}
+.lessonIndex {
+  padding: 22px;
+}
+.lessonIndex > div {
+  margin-top: 13px;
+  max-height: calc(90dvh - 230px);
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.lessonIndex button {
+  display: block;
+  font-size: 13px;
+  line-height: 1.6;
+  padding: 8px 0;
+  color: var(--muted);
+}
+.lessonIndex button:hover,
+.back:hover,
+.next a:hover,
+.crumb a:hover {
+  color: var(--accent);
+}
+.lessonIndex button.lab-link {
+  display: flex;
+  color: var(--hot);
+  font-weight: 600;
+  padding-top: 16px;
+}
+.issue button {
+  margin-top: 10px;
+}
+.next {
+  margin-top: 25px;
+  font-weight: 500;
+  font-size: 14px;
+}
+.next a:last-child {
+  margin-left: auto;
+}
+@media (max-width: 640px) {
+  .article {
+    padding: 18px;
+  }
+  .crumb {
+    line-height: 1.6;
+  }
+  .wiki {
+    font-size: 15px;
+  }
+  .summary {
+    font-size: 14px;
+  }
+  .wiki h2 {
+    font-size: 20px;
+  }
+  .reading-tools button {
+    font-size: 13px;
+  }
+  .wiki .katex {
+    font-size: 1.04em;
+  }
+  .wiki .katex:not(.katex-display .katex) {
+    display: inline-block;
+    max-width: 100%;
+    overflow-x: auto;
+    vertical-align: middle;
+  }
+}
+.wiki table {
+  max-width: 100%;
+  float: none;
+}
+.wiki hr {
+  height: 1px;
+  background: var(--border);
+  border: none;
+  margin: 24px 0;
+}
+.picker {
+  display: grid;
+  gap: 7px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.picker select {
+  min-width: 0;
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--soft);
+  color: var(--ink);
+  padding: 10px;
+  font-size: 14px;
+}
+.lessonIndex button[aria-pressed='true'] {
+  color: var(--hot);
+  font-weight: 600;
+}
+.sim-invite {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-radius: 13px;
+  background: color-mix(in srgb, #6399ff 9%, var(--card));
+  margin: 0 0 25px;
+  padding: 16px 19px;
+  line-height: 1.55;
+}
+.sim-invite strong {
+  font-size: 15px;
+}
+.sim-invite small {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 2px;
+}
+.sim-invite:hover {
+  background: color-mix(in srgb, #6399ff 14%, var(--card));
+}
+.sim-invite > svg {
+  margin-left: auto;
+}
+.sim-mini {
+  display: flex;
+  align-items: flex-end;
+  height: 38px;
+  gap: 3px;
+}
+.sim-mini i {
+  width: 5px;
+  border-radius: 2px 2px 0 0;
+  background: #608bf3;
+}
+.sim-mini i:nth-child(4),
+.sim-mini i:nth-child(5) {
+  background: var(--accent);
+}
+.sim-mini i:last-child {
+  background: #16b586;
+}
+.wiki a.sim-inline,
+.dark .wiki a.sim-inline {
+  display: inline-flex;
+  align-items: center;
+  color: var(--hot);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  padding: 6px 11px;
+  border-radius: 8px;
+  width: fit-content;
+  font-size: 13px;
+  gap: 5px;
+  margin: 5px 0;
+  font-weight: 500;
+}
+@media (max-width: 540px) {
+  .reading-tools {
+    gap: 0;
+    justify-content: space-between;
+  }
+  .reading-tools button {
+    font-size: 12px;
+    gap: 5px;
+  }
+  .reading-tools button svg {
+    width: 15px;
+  }
+  .sim-invite {
+    gap: 10px;
+    padding: 12px;
+  }
+  .sim-invite strong {
+    font-size: 13px;
+  }
+  .sim-invite small {
+    font-size: 11px;
+  }
+  .sim-mini {
+    gap: 2px;
+    height: 31px;
+  }
+  .sim-mini i {
+    width: 4px;
+  }
+}
+@media (max-width: 390px) {
+  .reading-tools button svg {
+    display: none;
+  }
+}
+.sim-code-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--hot);
+  font-size: 13px;
+  font-weight: 500;
+  margin: 16px 0 4px;
+}
+.sim-code-link:hover {
+  text-decoration: underline;
+}

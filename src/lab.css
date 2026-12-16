@@ -1,0 +1,164 @@
+.lab {
+  padding: 24px;
+}
+.lab.standalone {
+  max-width: 1040px;
+  margin: 35px auto;
+  padding: 0;
+}
+.lab h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-right: 35px;
+  font-size: 20px;
+  line-height: 1.5;
+}
+.snippet {
+  background: #141e30;
+  color: #e2e8f1;
+  border-radius: 14px;
+  overflow: hidden;
+  margin: 20px 0;
+  text-align: left;
+  font-size: 14px;
+}
+.codeTools,
+.codeTools span,
+.codeTools button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.codeTools {
+  background: #233147;
+  padding: 12px 18px;
+  font: 500 12px 'Be Vietnam Pro';
+  gap: 18px;
+}
+.codeTools span {
+  margin-right: auto;
+}
+.codeTools button:hover,
+.codeTools a:hover {
+  color: #ffae87;
+}
+.codeTools button svg,
+.codeTools a svg {
+  height: 15px;
+  width: 15px;
+}
+.snippet pre,
+.edit textarea,
+.io textarea,
+.io pre {
+  margin: 0;
+  padding: 18px;
+  overflow: auto;
+  tab-size: 4;
+  border: 0;
+  font:
+    400 13.5px/1.75 'JetBrains Mono',
+    monospace;
+  letter-spacing: 0;
+  font-variant-ligatures: none;
+}
+.snippet > pre {
+  max-height: 480px;
+}
+.edit {
+  height: min(36dvh, 400px);
+  position: relative;
+}
+.standalone .edit {
+  height: min(48dvh, 510px);
+}
+.edit textarea,
+.edit pre {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  white-space: pre;
+  resize: none;
+}
+.edit pre {
+  pointer-events: none;
+  scrollbar-color: transparent transparent;
+}
+.edit textarea {
+  color: transparent;
+  background: transparent;
+  caret-color: white;
+  outline-offset: -3px;
+}
+.edit textarea::selection {
+  background: #779be360;
+  color: transparent;
+}
+.io {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+.io > * {
+  min-width: 0;
+}
+.io textarea,
+.io pre {
+  display: block;
+  resize: none;
+  margin-top: 10px;
+  height: 130px;
+  width: 100%;
+  border: 1px solid var(--border);
+  background: var(--soft);
+  color: var(--ink);
+  border-radius: 11px;
+  padding: 12px;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  font-size: 13px;
+}
+.io .error {
+  color: var(--hot);
+}
+.lab small {
+  font-size: 12px;
+  color: var(--muted);
+}
+@media (max-width: 640px) {
+  .lab {
+    padding: 18px 13px;
+  }
+  .io {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .io textarea,
+  .io pre {
+    height: 84px;
+    margin-top: 6px;
+  }
+  .snippet pre,
+  .edit textarea {
+    font-size: 12px;
+    padding: 12px;
+  }
+  .codeTools {
+    padding: 13px;
+    gap: 13px;
+  }
+  .lab h2 {
+    font-size: 16px;
+  }
+  .codeTools button {
+    font-size: 11px;
+  }
+  .snippet {
+    margin: 15px 0;
+  }
+}

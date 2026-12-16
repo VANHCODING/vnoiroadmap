@@ -1,0 +1,889 @@
+[
+  {
+    "title": "Khái niệm cơ bản",
+    "lessons": [
+      {
+        "id": "01-01",
+        "title": "Casework",
+        "difficulty": 1,
+        "path": ""
+      },
+      {
+        "id": "01-02",
+        "title": "Implementation",
+        "difficulty": 1,
+        "path": ""
+      },
+      {
+        "id": "01-03",
+        "title": "Hardcode",
+        "difficulty": 1,
+        "path": ""
+      },
+      {
+        "id": "01-04",
+        "title": "Truy vấn (Queries)",
+        "difficulty": 1,
+        "path": ""
+      }
+    ]
+  },
+  {
+    "title": "Thuật toán cơ bản (Phần 1)",
+    "lessons": [
+      {
+        "id": "02-01",
+        "title": "Tầm quan trọng của Thuật Toán",
+        "difficulty": 1,
+        "path": "vi/translate/topcoder/The-Importance-of-Algorithm"
+      },
+      {
+        "id": "02-02",
+        "title": "Độ phức tạp thuật toán (Big-O)",
+        "difficulty": 1,
+        "path": "vi/algo/basic/computational-complexity"
+      },
+      {
+        "id": "02-03",
+        "title": "Brute Force (Trâu bò)",
+        "difficulty": 1,
+        "path": "vi/translate/topcoder/Planning-an-Approach-to-a-Topcoder-Problem-Part-1"
+      },
+      {
+        "id": "02-04",
+        "title": "Đệ quy (Recursion)",
+        "difficulty": 1,
+        "path": "vi/algo/basic/backtracking"
+      },
+      {
+        "id": "02-05",
+        "title": "Quay lui (Backtracking)",
+        "difficulty": 1,
+        "path": "vi/algo/basic/backtracking"
+      },
+      {
+        "id": "02-06",
+        "title": "Nhánh cận (Branch & Bound)",
+        "difficulty": 1,
+        "path": ""
+      }
+    ]
+  },
+  {
+    "title": "Lý thuyết số cơ bản",
+    "lessons": [
+      {
+        "id": "03-01",
+        "title": "Modulo và GCD (Thuật toán Euclid)",
+        "difficulty": 1,
+        "path": "vi/algo/algebra/euclid"
+      },
+      {
+        "id": "03-02",
+        "title": "Sàng nguyên tố (Prime Sieve)",
+        "difficulty": 1,
+        "path": "vi/algo/algebra/prime_sieve"
+      },
+      {
+        "id": "03-03",
+        "title": "Lũy thừa nhị phân (Binary Exponentiation)",
+        "difficulty": 1,
+        "path": "vi/algo/algebra/binary_exponentation"
+      },
+      {
+        "id": "03-04",
+        "title": "Nghịch đảo modulo",
+        "difficulty": 1,
+        "path": "vi/algo/math/modular-inverse"
+      },
+      {
+        "id": "03-05",
+        "title": "Hàm số học (Arithmetic Functions)",
+        "difficulty": 1,
+        "path": "vi/algo/math/divisors"
+      },
+      {
+        "id": "03-06",
+        "title": "Hệ số nhị thức (nCk)",
+        "difficulty": 1,
+        "path": "vi/algo/algebra/nCk"
+      }
+    ]
+  },
+  {
+    "title": "Sắp xếp",
+    "lessons": [
+      {
+        "id": "04-01",
+        "title": "Tổng quan các thuật toán sắp xếp",
+        "difficulty": 1,
+        "path": "vi/algo/basic/sorting-new"
+      },
+      {
+        "id": "04-02",
+        "title": "Quick Sort",
+        "difficulty": 1,
+        "path": "vi/algo/basic/sorting-new"
+      },
+      {
+        "id": "04-03",
+        "title": "Merge Sort",
+        "difficulty": 1,
+        "path": "vi/algo/basic/sorting-new"
+      },
+      {
+        "id": "04-04",
+        "title": "Counting Sort và Radix Sort",
+        "difficulty": 1,
+        "path": "vi/algo/basic/sorting-new"
+      }
+    ]
+  },
+  {
+    "title": "Thuật toán Tham lam",
+    "lessons": [
+      {
+        "id": "05-01",
+        "title": "Tham lam cơ bản",
+        "difficulty": 2,
+        "path": "vi/algo/greedy-new"
+      }
+    ]
+  },
+  {
+    "title": "Thuật toán cơ bản (Phần 2)",
+    "lessons": [
+      {
+        "id": "06-01",
+        "title": "Hai con trỏ (Two Pointers)",
+        "difficulty": 1,
+        "path": "vi/algo/basic/two-pointers"
+      },
+      {
+        "id": "06-02",
+        "title": "Tìm kiếm nhị phân (Binary Search)",
+        "difficulty": 1,
+        "path": "vi/algo/basic/Binary-Search"
+      },
+      {
+        "id": "06-03",
+        "title": "Dãy con tăng dài nhất (LIS)",
+        "difficulty": 1,
+        "path": "vi/algo/dp/basic-problems"
+      },
+      {
+        "id": "06-04",
+        "title": "Nhập môn Quy hoạch động",
+        "difficulty": 1,
+        "path": "vi/translate/topcoder/dynamic-programming"
+      },
+      {
+        "id": "06-05",
+        "title": "Xâu con chung dài nhất (LCS)",
+        "difficulty": 1,
+        "path": "vi/algo/dp/basic-problems"
+      },
+      {
+        "id": "06-06",
+        "title": "Quy hoạch động cái túi (Knapsack)",
+        "difficulty": 2,
+        "path": "vi/algo/dp/dp-knapsack-1"
+      },
+      {
+        "id": "06-07",
+        "title": "Meet in the Middle",
+        "difficulty": 2,
+        "path": "vi/algo/basic/meet-in-the-middle"
+      },
+      {
+        "id": "06-08",
+        "title": "Thao tác bit (Bitwise Operations)",
+        "difficulty": 1,
+        "path": "vi/algo/basic/bitwise-operators"
+      }
+    ]
+  },
+  {
+    "title": "Cấu trúc dữ liệu cơ bản (Phần 1)",
+    "lessons": [
+      {
+        "id": "07-01",
+        "title": "Tổng quan về cấu trúc dữ liệu",
+        "difficulty": 1,
+        "path": "vi/algo/data-structures/data-structures-overview"
+      },
+      {
+        "id": "07-02",
+        "title": "Ngăn xếp (Stack)",
+        "difficulty": 1,
+        "path": "vi/algo/data-structures/Stack"
+      },
+      {
+        "id": "07-03",
+        "title": "Hàng đợi (Queue)",
+        "difficulty": 1,
+        "path": "",
+        "external": "https://cplusplus.com/reference/queue/queue/"
+      },
+      {
+        "id": "07-04",
+        "title": "Mảng cộng dồn và Mảng hiệu",
+        "difficulty": 1,
+        "path": "vi/algo/data-structures/prefix-sum-and-difference-array"
+      },
+      {
+        "id": "07-05",
+        "title": "Deque và Monotonic Stack/Queue",
+        "difficulty": 2,
+        "path": "vi/algo/data-structures/deque-min-max"
+      },
+      {
+        "id": "07-06",
+        "title": "Bảng thưa (Sparse Table) và RMQ",
+        "difficulty": 2,
+        "path": "vi/algo/data-structures/rmq"
+      },
+      {
+        "id": "07-07",
+        "title": "Hàng đợi ưu tiên (Priority Queue / Heap)",
+        "difficulty": 2,
+        "path": "vi/translate/wcipeg/Binary-Heap"
+      }
+    ]
+  },
+  {
+    "title": "Cấu trúc dữ liệu cơ bản (Phần 2)",
+    "lessons": [
+      {
+        "id": "08-01",
+        "title": "Mảng và Danh sách liên kết",
+        "difficulty": 2,
+        "path": "vi/algo/data-structures/array-vs-linked-lists"
+      },
+      {
+        "id": "08-02",
+        "title": "Bảng băm (Hash Table)",
+        "difficulty": 2,
+        "path": "vi/algo/data-structures/hash-table"
+      },
+      {
+        "id": "08-03",
+        "title": "Cây đỏ đen (Set / Map)",
+        "difficulty": 2,
+        "path": ""
+      },
+      {
+        "id": "08-04",
+        "title": "Rời rạc hoá (Nén số)",
+        "difficulty": 1,
+        "path": "vi/algo/trick/Roi-rac-hoa-va-ung-dung"
+      }
+    ]
+  },
+  {
+    "title": "Lý thuyết đồ thị cơ bản",
+    "lessons": [
+      {
+        "id": "09-01",
+        "title": "Tổng quan lý thuyết đồ thị",
+        "difficulty": 2,
+        "path": "vi/algo/graph-theory/graph"
+      },
+      {
+        "id": "09-02",
+        "title": "BFS (Duyệt theo chiều rộng)",
+        "difficulty": 2,
+        "path": "vi/algo/graph-theory/breadth-first-search"
+      },
+      {
+        "id": "09-03",
+        "title": "BFS 0-1",
+        "difficulty": 2,
+        "path": "vi/algo/graph-theory/bfs-01"
+      },
+      {
+        "id": "09-04",
+        "title": "DFS (Duyệt theo chiều sâu) và DFS Tree",
+        "difficulty": 2,
+        "path": "vi/algo/graph-theory/Depth-First-Search-Tree"
+      },
+      {
+        "id": "09-05",
+        "title": "Khớp và Cầu (Articulation Points & Bridges)",
+        "difficulty": 2,
+        "path": "vi/algo/graph-theory/Depth-First-Search-Tree"
+      },
+      {
+        "id": "09-06",
+        "title": "Sắp xếp Tô-pô (Topological Sort)",
+        "difficulty": 2,
+        "path": "vi/algo/graph-theory/topological-sort"
+      },
+      {
+        "id": "09-07",
+        "title": "Thành phần liên thông mạnh (SCC)",
+        "difficulty": 2,
+        "path": "vi/algo/graph-theory/Depth-First-Search-Tree"
+      },
+      {
+        "id": "09-08",
+        "title": "Euler Tour trên cây",
+        "difficulty": 2,
+        "path": "vi/algo/graph-theory/euler-tour-on-tree"
+      },
+      {
+        "id": "09-09",
+        "title": "Đường đi và Chu trình Euler",
+        "difficulty": 2,
+        "path": "vi/algo/graph-theory/euler-cycle"
+      }
+    ]
+  },
+  {
+    "title": "Đường đi ngắn nhất",
+    "lessons": [
+      {
+        "id": "10-01",
+        "title": "Đường đi ngắn nhất trên DAG",
+        "difficulty": 1,
+        "path": "vi/algo/graph-theory/shortest-path"
+      },
+      {
+        "id": "10-02",
+        "title": "Floyd-Warshall",
+        "difficulty": 2,
+        "path": "vi/algo/graph-theory/shortest-path"
+      },
+      {
+        "id": "10-03",
+        "title": "Dijkstra",
+        "difficulty": 2,
+        "path": "vi/algo/graph-theory/shortest-path"
+      },
+      {
+        "id": "10-04",
+        "title": "Bellman-Ford",
+        "difficulty": 2,
+        "path": "vi/algo/graph-theory/shortest-path-2"
+      },
+      {
+        "id": "10-05",
+        "title": "SPFA (Shortest Path Faster Algorithm)",
+        "difficulty": 2,
+        "path": "vi/algo/graph-theory/spfa"
+      }
+    ]
+  },
+  {
+    "title": "Lý thuyết đồ thị trung cấp",
+    "lessons": [
+      {
+        "id": "11-01",
+        "title": "Disjoint Set Union (DSU / Union-Find)",
+        "difficulty": 2,
+        "path": "vi/algo/data-structures/disjoint-set-union"
+      },
+      {
+        "id": "11-02",
+        "title": "Cây khung nhỏ nhất (MST — Kruskal, Prim)",
+        "difficulty": 2,
+        "path": "vi/algo/graph-theory/minimum-spanning-tree"
+      },
+      {
+        "id": "11-03",
+        "title": "LCA — Binary Lifting",
+        "difficulty": 2,
+        "path": "vi/algo/data-structures/lca-binlift"
+      },
+      {
+        "id": "11-04",
+        "title": "LCA — Euler Tour + RMQ",
+        "difficulty": 2,
+        "path": "vi/translate/topcoder/Range-Minimum-Query-and-Lowest-Common-Ancestor"
+      },
+      {
+        "id": "11-05",
+        "title": "DSU trên cây (DSU on Tree / Small to Large)",
+        "difficulty": 3,
+        "path": "vi/algo/data-structures/disjoint-set-union"
+      }
+    ]
+  },
+  {
+    "title": "Cấu trúc dữ liệu dạng cây (Phần 1)",
+    "lessons": [
+      {
+        "id": "12-01",
+        "title": "Fenwick Tree (BIT — Binary Indexed Tree)",
+        "difficulty": 2,
+        "path": "vi/algo/data-structures/fenwick"
+      },
+      {
+        "id": "12-02",
+        "title": "Cây Phân Đoạn (Segment Tree)",
+        "difficulty": 2,
+        "path": "vi/algo/data-structures/segment-tree-basic"
+      },
+      {
+        "id": "12-03",
+        "title": "Tìm kiếm trên Segment Tree (Segment Tree Walk)",
+        "difficulty": 2,
+        "path": "vi/algo/data-structures/segment-tree-extend"
+      }
+    ]
+  },
+  {
+    "title": "Xử lý xâu cơ bản",
+    "lessons": [
+      {
+        "id": "13-01",
+        "title": "Hash xâu (String Hashing)",
+        "difficulty": 2,
+        "path": "vi/algo/string/hash"
+      },
+      {
+        "id": "13-02",
+        "title": "Thuật toán KMP",
+        "difficulty": 2,
+        "path": "vi/algo/string/kmp"
+      },
+      {
+        "id": "13-03",
+        "title": "Thuật toán Manacher",
+        "difficulty": 2,
+        "path": "vi/algo/string/manacher"
+      },
+      {
+        "id": "13-04",
+        "title": "Trie (Cây tiền tố)",
+        "difficulty": 2,
+        "path": "vi/algo/string/trie"
+      },
+      {
+        "id": "13-05",
+        "title": "Z-function",
+        "difficulty": 3,
+        "path": "vi/algo/string/z-algo"
+      }
+    ]
+  },
+  {
+    "title": "Hình học tính toán",
+    "lessons": [
+      {
+        "id": "14-01",
+        "title": "Hình học cơ bản (Vector, Điểm, Đường thẳng)",
+        "difficulty": 1,
+        "path": "vi/algo/geometry/basic-geometry-1"
+      },
+      {
+        "id": "14-02",
+        "title": "Đa giác và Điểm trong đa giác",
+        "difficulty": 1,
+        "path": "vi/algo/geometry/basic-geometry-3"
+      },
+      {
+        "id": "14-03",
+        "title": "Thuật toán đường quét (Sweep Line)",
+        "difficulty": 2,
+        "path": "vi/algo/geometry/Sweep-Line"
+      },
+      {
+        "id": "14-04",
+        "title": "Bao lồi (Convex Hull)",
+        "difficulty": 3,
+        "path": "vi/translate/wcipeg/Convex-Hull"
+      }
+    ]
+  },
+  {
+    "title": "Quy hoạch động nâng cao",
+    "lessons": [
+      {
+        "id": "15-01",
+        "title": "QHĐ Bitmask",
+        "difficulty": 2,
+        "path": "vi/algo/dp/dp-bitmask"
+      },
+      {
+        "id": "15-02",
+        "title": "QHĐ Chữ số (Digit DP)",
+        "difficulty": 2,
+        "path": "vi/algo/dp/digit-dp"
+      },
+      {
+        "id": "15-03",
+        "title": "QHĐ trên cây",
+        "difficulty": 3,
+        "path": "vi/algo/dp/treedp"
+      },
+      {
+        "id": "15-04",
+        "title": "QHĐ Chia để trị (D&C Optimization)",
+        "difficulty": 3,
+        "path": "vi/algo/dp/dpdnc"
+      },
+      {
+        "id": "15-05",
+        "title": "Bao lồi trong QHĐ (Convex Hull Trick)",
+        "difficulty": 3,
+        "path": "vi/algo/dp/cht"
+      },
+      {
+        "id": "15-06",
+        "title": "Tối ưu QHĐ 1D/1D",
+        "difficulty": 3,
+        "path": "vi/vnoi-magazine/2023/1d1d-dp-optimization"
+      },
+      {
+        "id": "15-07",
+        "title": "Nhân ma trận và QHĐ tuyến tính",
+        "difficulty": 3,
+        "path": "vi/algo/trick/matrix-multiplication"
+      }
+    ]
+  },
+  {
+    "title": "Chia căn (Sqrt Decomposition)",
+    "lessons": [
+      {
+        "id": "16-01",
+        "title": "Chia căn cơ bản",
+        "difficulty": 2,
+        "path": "vi/algo/data-structures/sqrt-decomposition-I-new"
+      },
+      {
+        "id": "16-02",
+        "title": "Giải thuật Mo (Mo's Algorithm)",
+        "difficulty": 2,
+        "path": "vi/algo/data-structures/mo-algorithm"
+      },
+      {
+        "id": "16-03",
+        "title": "Chia căn nâng cao",
+        "difficulty": 3,
+        "path": "vi/algo/data-structures/sqrt-decomposition-II-new"
+      }
+    ]
+  },
+  {
+    "title": "Toán học trung cấp",
+    "lessons": [
+      {
+        "id": "17-01",
+        "title": "Kiểm tra số nguyên tố",
+        "difficulty": 2,
+        "path": "vi/algo/algebra/primality_check"
+      },
+      {
+        "id": "17-02",
+        "title": "Phân tích thừa số nguyên tố",
+        "difficulty": 2,
+        "path": "vi/algo/math/integer-factorization"
+      },
+      {
+        "id": "17-03",
+        "title": "Phi hàm Euler và Định lý Euler",
+        "difficulty": 2,
+        "path": "vi/algo/algebra/phi-ham-euler"
+      },
+      {
+        "id": "17-04",
+        "title": "Định lý Thặng dư Trung Hoa (CRT)",
+        "difficulty": 3,
+        "path": "vi/algo/math/crt"
+      },
+      {
+        "id": "17-05",
+        "title": "Tổ hợp và Xác suất",
+        "difficulty": 2,
+        "path": "vi/translate/he/Number-Theory-5"
+      },
+      {
+        "id": "17-06",
+        "title": "Bao hàm - Loại trừ (Inclusion-Exclusion)",
+        "difficulty": 2,
+        "path": "vi/algo/algebra/pie"
+      }
+    ]
+  },
+  {
+    "title": "Kỹ năng thi cử",
+    "lessons": [
+      {
+        "id": "18-01",
+        "title": "Kỹ thuật sinh test và stress test",
+        "difficulty": 1,
+        "path": "vi/algo/skill/sinh-test-new"
+      },
+      {
+        "id": "18-02",
+        "title": "Viết trình chấm (Checker)",
+        "difficulty": 1,
+        "path": "vi/algo/skill/viet-trinh-cham"
+      },
+      {
+        "id": "18-03",
+        "title": "Tổng hợp lời khuyên cho kỳ thi",
+        "difficulty": 1,
+        "path": "vi/algo/skill/Ki-nang-thi-cu"
+      }
+    ]
+  },
+  {
+    "title": "Lý thuyết trò chơi",
+    "lessons": [
+      {
+        "id": "19-01",
+        "title": "Trò chơi Nim và Định lý Sprague-Grundy",
+        "difficulty": 3,
+        "path": "vi/algo/math/game-theory"
+      },
+      {
+        "id": "19-02",
+        "title": "Cắt tỉa Alpha-Beta",
+        "difficulty": 3,
+        "path": "vi/algo/games/Giai-Thuat-Cat-Tia-Alpha-beta"
+      }
+    ]
+  },
+  {
+    "title": "Tìm kiếm nâng cao",
+    "lessons": [
+      {
+        "id": "20-01",
+        "title": "Chặt nhị phân song song (Parallel Binary Search)",
+        "difficulty": 3,
+        "path": "vi/algo/search/parallel-binary-search"
+      },
+      {
+        "id": "20-02",
+        "title": "Tìm kiếm tam phân (Ternary Search)",
+        "difficulty": 3,
+        "path": "vi/translate/emaxx/Tim-kiem-tam-phan-Ternary-Search"
+      },
+      {
+        "id": "20-03",
+        "title": "Local Search",
+        "difficulty": 3,
+        "path": "vi/algo/search/Local-Search"
+      },
+      {
+        "id": "20-04",
+        "title": "Chia để trị (Divide & Conquer)",
+        "difficulty": 2,
+        "path": "vi/algo/basic/divide-and-conquer"
+      }
+    ]
+  },
+  {
+    "title": "Lý thuyết đồ thị nâng cao",
+    "lessons": [
+      {
+        "id": "21-01",
+        "title": "Bài toán 2-SAT",
+        "difficulty": 3,
+        "path": "vi/algo/graph-theory/2-SAT"
+      },
+      {
+        "id": "21-02",
+        "title": "DSU Rollback (DSU với hoàn tác)",
+        "difficulty": 3,
+        "path": "vi/algo/data-structures/dsu-rollback"
+      },
+      {
+        "id": "21-03",
+        "title": "Heavy Light Decomposition (HLD)",
+        "difficulty": 3,
+        "path": "vi/algo/data-structures/heavy-light-decomposition"
+      },
+      {
+        "id": "21-04",
+        "title": "Phân tách trọng tâm (Centroid Decomposition)",
+        "difficulty": 3,
+        "path": "vi/algo/graph-theory/centroid-decomposition"
+      }
+    ]
+  },
+  {
+    "title": "Cấu trúc dữ liệu cây nâng cao",
+    "lessons": [
+      {
+        "id": "22-01",
+        "title": "Segment Tree viết gọn và hiệu quả",
+        "difficulty": 3,
+        "path": "vi/translate/codeforces/Efficient-and-easy-segment-trees"
+      },
+      {
+        "id": "22-02",
+        "title": "Fenwick Tree 2D",
+        "difficulty": 3,
+        "path": "vi/algo/data-structures/fenwick-2d"
+      },
+      {
+        "id": "22-03",
+        "title": "Persistent Data Structures",
+        "difficulty": 3,
+        "path": "vi/algo/data-structures/persistent-data-structures-2"
+      },
+      {
+        "id": "22-04",
+        "title": "Li-chao Tree",
+        "difficulty": 4,
+        "path": "vi/algo/data-structures/lichao-tree"
+      },
+      {
+        "id": "22-05",
+        "title": "Static Wavelet Tree",
+        "difficulty": 3,
+        "path": "vi/algo/data-structures/static-wavelet-tree"
+      },
+      {
+        "id": "22-06",
+        "title": "Skip List",
+        "difficulty": 3,
+        "path": "vi/algo/data-structures/Skip-Lists"
+      },
+      {
+        "id": "22-07",
+        "title": "Nhảy nhị phân bộ nhớ O(n)",
+        "difficulty": 3,
+        "path": "vi/vnoi-magazine/2023/binary-lifting"
+      }
+    ]
+  },
+  {
+    "title": "Luồng (Flow)",
+    "lessons": [
+      {
+        "id": "23-01",
+        "title": "Luồng cực đại (Max Flow)",
+        "difficulty": 3,
+        "path": "vi/algo/graph-theory/flow"
+      },
+      {
+        "id": "23-02",
+        "title": "Luồng với chi phí cực tiểu (MCMF)",
+        "difficulty": 3,
+        "path": "vi/algo/graph-theory/min-cost-flow"
+      },
+      {
+        "id": "23-03",
+        "title": "Cặp ghép cực đại (Bipartite Matching)",
+        "difficulty": 3,
+        "path": "vi/algo/graph-theory/max-matching"
+      },
+      {
+        "id": "23-04",
+        "title": "Ứng dụng của luồng trên mạng",
+        "difficulty": 3,
+        "path": "vi/algo/graph-theory/flow-application"
+      }
+    ]
+  },
+  {
+    "title": "Toán học nâng cao",
+    "lessons": [
+      {
+        "id": "24-01",
+        "title": "Logarit rời rạc",
+        "difficulty": 3,
+        "path": "vi/algo/math/discrete-log"
+      },
+      {
+        "id": "24-02",
+        "title": "Căn bậc hai modulo",
+        "difficulty": 3,
+        "path": "vi/algo/math/sqrt-mod-p"
+      },
+      {
+        "id": "24-03",
+        "title": "Nhân nhanh đa thức (FFT)",
+        "difficulty": 4,
+        "path": "vi/algo/trick/FFT"
+      },
+      {
+        "id": "24-04",
+        "title": "Hàm Mobius và Đảo Mobius",
+        "difficulty": 4,
+        "path": "vi/translate/quora/mobius-function"
+      },
+      {
+        "id": "24-05",
+        "title": "Hàm nhân tính (Multiplicative Function)",
+        "difficulty": 4,
+        "path": "vi/algo/math/multiplicative-function"
+      },
+      {
+        "id": "24-06",
+        "title": "Matroid",
+        "difficulty": 4,
+        "path": "vi/algo/math/matroid"
+      }
+    ]
+  },
+  {
+    "title": "Xử lý xâu nâng cao",
+    "lessons": [
+      {
+        "id": "25-01",
+        "title": "Aho-Corasick",
+        "difficulty": 3,
+        "path": "vi/algo/string/aho-corasick"
+      },
+      {
+        "id": "25-02",
+        "title": "Suffix Array",
+        "difficulty": 4,
+        "path": "vi/algo/string/suffix-array"
+      },
+      {
+        "id": "25-03",
+        "title": "Suffix Automaton (SAM)",
+        "difficulty": 4,
+        "path": "vi/algo/string/suffix-automaton"
+      },
+      {
+        "id": "25-04",
+        "title": "Palindrome Tree (Eertree)",
+        "difficulty": 4,
+        "path": "vi/translate/codeforces/palindrome-tree"
+      }
+    ]
+  },
+  {
+    "title": "Kỹ thuật Quy hoạch động nâng cao",
+    "lessons": [
+      {
+        "id": "26-01",
+        "title": "QHĐ SOS (Sum over Subsets) — Phần 1",
+        "difficulty": 3,
+        "path": "vi/algo/dp/dp-sos-1"
+      },
+      {
+        "id": "26-02",
+        "title": "QHĐ SOS — Phần 2",
+        "difficulty": 4,
+        "path": "vi/algo/dp/dp-sos-2"
+      },
+      {
+        "id": "26-03",
+        "title": "Knapsack nâng cao (Phần 2)",
+        "difficulty": 4,
+        "path": "vi/algo/dp/dp-knapsack-2"
+      },
+      {
+        "id": "26-04",
+        "title": "Áp dụng bất ngờ của đạo hàm",
+        "difficulty": 3,
+        "path": "vi/vnoi-magazine/2023/derivative-application"
+      },
+      {
+        "id": "26-05",
+        "title": "Sum-constrained Convex Optimization",
+        "difficulty": 5,
+        "path": "vi/algo/trick/convex_greedy"
+      }
+    ]
+  }
+]
